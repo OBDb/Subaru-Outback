@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221358
+test_cases:
+- expected_values:
+    OUTBACK_DIRECT_FUEL_INJ_TIME_2: 0.5
+  response: 7E805621358007D

@@ -19,6 +19,12 @@ test_cases:
     OUTBACK_TP_RR: 36.6
   response: 75B07621022A8AEB7AD
 - expected_values:
+    OUTBACK_TP_FL: 34
+    OUTBACK_TP_FR: 32.6
+    OUTBACK_TP_RL: 34.8
+    OUTBACK_TP_RR: 33.4
+  response: 75B07621022AAA3A7AE
+- expected_values:
     OUTBACK_TP_FL: 35.6
     OUTBACK_TP_FR: 34.6
     OUTBACK_TP_RL: 36.8
