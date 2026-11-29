@@ -4,5 +4,5 @@ test_cases:
     OUTBACK_EXH_VVT_RETARD_ANG: -1
   response: 7E8046210EC31
 - expected_values:
-    OUTBACK_EXH_VVT_RETARD_ANG: 0
-  response: 7E8046210EC32
+    OUTBACK_EXH_VVT_RETARD_ANG: 39
+  response: 7E8046210EC59

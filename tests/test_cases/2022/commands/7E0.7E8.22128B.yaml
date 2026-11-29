@@ -4,5 +4,8 @@ test_cases:
     OUTBACK_IDLE_SPD_CTRL: -0.44
   response: 7E80562128B7504
 - expected_values:
+    OUTBACK_IDLE_SPD_CTRL: -0.36
+  response: 7E80562128B750C
+- expected_values:
     OUTBACK_IDLE_SPD_CTRL: 0.39
   response: 7E80562128B7557

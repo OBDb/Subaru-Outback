@@ -4,23 +4,8 @@ test_cases:
     OUTBACK_TRANS_TURBINE_SPD: 0
   response: '7E8056212980000'
 - expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 689
-  response: 7E80562129802B1
+    OUTBACK_TRANS_TURBINE_SPD: 1277
+  response: 7E80562129804FD
 - expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 701
-  response: 7E80562129802BD
-- expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 709
-  response: 7E80562129802C5
-- expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 711
-  response: 7E80562129802C7
-- expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 722
-  response: 7E80562129802D2
-- expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 769
-  response: '7E8056212980301'
-- expected_values:
-    OUTBACK_TRANS_TURBINE_SPD: 790
-  response: '7E8056212980316'
+    OUTBACK_TRANS_TURBINE_SPD: 2991
+  response: 7E8056212980BAF

@@ -1,29 +1,11 @@
 command_id: 7E0.7E8.22128A
 test_cases:
 - expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: -0.08
-  response: 7E80562128A7528
+    OUTBACK_IDLE_MAF_FEEDBACK: -0.68
+  response: 7E80562128A74EC
 - expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0
-  response: 7E80562128A7530
+    OUTBACK_IDLE_MAF_FEEDBACK: -0.67
+  response: 7E80562128A74ED
 - expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0.16
-  response: 7E80562128A7540
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0.23
-  response: 7E80562128A7547
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0.38
-  response: 7E80562128A7556
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0.53
-  response: 7E80562128A7565
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 0.79
-  response: 7E80562128A757F
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 1.3
-  response: 7E80562128A75B2
-- expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: 1.87
-  response: 7E80562128A75EB
+    OUTBACK_IDLE_MAF_FEEDBACK: -0.38
+  response: 7E80562128A750A

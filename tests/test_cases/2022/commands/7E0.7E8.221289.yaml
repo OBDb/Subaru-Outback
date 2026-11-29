@@ -4,26 +4,11 @@ test_cases:
     OUTBACK_IDLE_MAF: 4.86
   response: 7E80562128901E6
 - expected_values:
-    OUTBACK_IDLE_MAF: 4.95
-  response: 7E80562128901EF
+    OUTBACK_IDLE_MAF: 7.65
+  response: 7E80562128902FD
 - expected_values:
-    OUTBACK_IDLE_MAF: 5.37
-  response: '7E8056212890219'
+    OUTBACK_IDLE_MAF: 7.68
+  response: '7E8056212890300'
 - expected_values:
-    OUTBACK_IDLE_MAF: 5.77
-  response: '7E8056212890241'
-- expected_values:
-    OUTBACK_IDLE_MAF: 6
-  response: '7E8056212890258'
-- expected_values:
-    OUTBACK_IDLE_MAF: 6.81
-  response: 7E80562128902A9
-- expected_values:
-    OUTBACK_IDLE_MAF: 7.06
-  response: 7E80562128902C2
-- expected_values:
-    OUTBACK_IDLE_MAF: 7.83
-  response: 7E805621289030F
-- expected_values:
-    OUTBACK_IDLE_MAF: 7.91
-  response: '7E8056212890317'
+    OUTBACK_IDLE_MAF: 10.35
+  response: 7E805621289040B
