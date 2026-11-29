@@ -1,20 +1,8 @@
 command_id: 7E0.7E8.221357
 test_cases:
 - expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 1.468
-  response: 7E805621357016F
-- expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 1.48
-  response: '7E8056213570172'
-- expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 1.528
-  response: 7E805621357017E
-- expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 1.768
-  response: 7E80562135701BA
-- expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 1.792
-  response: 7E80562135701C0
+    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 0.5
+  response: 7E805621357007D
 - expected_values:
     OUTBACK_DIRECT_FUEL_INJ_TIME_1: 2.004
   response: 7E80562135701F5
@@ -22,8 +10,5 @@ test_cases:
     OUTBACK_DIRECT_FUEL_INJ_TIME_1: 2.064
   response: '7E8056213570204'
 - expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 2.128
-  response: '7E8056213570214'
-- expected_values:
-    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 2.38
-  response: '7E8056213570253'
+    OUTBACK_DIRECT_FUEL_INJ_TIME_1: 3.24
+  response: 7E805621357032A
