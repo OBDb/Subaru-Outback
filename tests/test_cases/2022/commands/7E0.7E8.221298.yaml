@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221298
+test_cases:
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 0
+  response: '7E8056212980000'
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 689
+  response: 7E80562129802B1
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 701
+  response: 7E80562129802BD
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 709
+  response: 7E80562129802C5
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 711
+  response: 7E80562129802C7
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 722
+  response: 7E80562129802D2
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 769
+  response: '7E8056212980301'
+- expected_values:
+    OUTBACK_TRANS_TURBINE_SPD: 790
+  response: '7E8056212980316'
