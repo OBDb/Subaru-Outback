@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     OUTBACK_THROTTLE_MOTOR_V: 13.92
   response: 7E804621275AE
+- expected_values:
+    OUTBACK_THROTTLE_MOTOR_V: 14
+  response: 7E804621275AF

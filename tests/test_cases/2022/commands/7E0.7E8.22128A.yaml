@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22128A
 test_cases:
 - expected_values:
-    OUTBACK_IDLE_MAF_FEEDBACK: -0.68
-  response: 7E80562128A74EC
+    OUTBACK_IDLE_MAF_FEEDBACK: -1.39
+  response: 7E80562128A74A5
 - expected_values:
     OUTBACK_IDLE_MAF_FEEDBACK: -0.67
   response: 7E80562128A74ED

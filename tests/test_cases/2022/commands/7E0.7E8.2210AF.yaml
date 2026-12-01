@@ -10,6 +10,9 @@ test_cases:
     OUTBACK_TUMBLE_GEN_VLV_POS: 1.12
   response: 7E8046210AF38
 - expected_values:
+    OUTBACK_TUMBLE_GEN_VLV_POS: 1.14
+  response: 7E8046210AF39
+- expected_values:
     OUTBACK_TUMBLE_GEN_VLV_POS: 1.16
   response: 7E8046210AF3A
 - expected_values:

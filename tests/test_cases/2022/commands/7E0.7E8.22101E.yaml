@@ -25,3 +25,8 @@ test_cases:
   response: |-
     7E8100962101E1B2A00
     7E82100018F00000000
+- expected_values:
+    OUTBACK_TRIP_CNT: 6959
+  response: |-
+    7E8100962101E1B2F00
+    7E8210009FE00000000
