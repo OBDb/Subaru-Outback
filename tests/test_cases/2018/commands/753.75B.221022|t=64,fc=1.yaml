@@ -37,6 +37,14 @@ test_cases:
     OUTBACK_TP_RR: 32.2
   response: 75B07621022B4B5A187
 - expected_values:
+    OUTBACK_TP_FL: 36.4
+    OUTBACK_TP_FR: 36
+    OUTBACK_TP_RL: 35.4
+    OUTBACK_TP_RR: 35.6
+  response: |-
+    75B07621022B6B4B2B1
+    75B027E00
+- expected_values:
     OUTBACK_TP_FL: 37
     OUTBACK_TP_FR: 36.8
     OUTBACK_TP_RL: 37
