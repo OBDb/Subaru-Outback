@@ -4,5 +4,5 @@ test_cases:
     OUTBACK_CVT_T: 0
   response: 7AB046210D232
 - expected_values:
-    OUTBACK_CVT_T: 99
-  response: 7AB046210D295
+    OUTBACK_CVT_T: 102
+  response: 7AB046210D298
