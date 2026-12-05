@@ -4,5 +4,5 @@ test_cases:
     EOT: 25
   response: 7E803415C41
 - expected_values:
-    EOT: 96
-  response: 7E803415C88
+    EOT: 97
+  response: 7E803415C89
