@@ -7,8 +7,8 @@ test_cases:
     OUTBACK_TP_RR: null
   response: 75B0762102200000000
 - expected_values:
-    OUTBACK_TP_RL: 33
-  response: 75B07621022000000A5
+    OUTBACK_TP_RL: 32.8
+  response: 75B07621022000000A4
 - expected_values:
     OUTBACK_TP_RR: 29.2
   response: 75B0762102200009200
