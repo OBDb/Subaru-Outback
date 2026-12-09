@@ -123,7 +123,7 @@ supported_commands_by_ecu:
   - 7E1.7E9.0105
 unsupported_commands_by_ecu:
   "746":
-  - 746.221032:OUTBACK_STEER_ANGLE_746
+  - '746.221032'
   "7A2":
   - 7A2.221135|t=64,fc=1:OUTBACK_12V_C
   - 7A2.7AA.220005:OUTBACK_ECT

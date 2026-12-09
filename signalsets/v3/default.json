@@ -6,7 +6,7 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 1, "dbgfilter": { "to": 2014, "from": 2020 },
+{ "hdr": "746", "cmd": {"22": "1032"}, "freq": 1, "filter": { "to": 2019, "from": 2025 }, "dbgfilter": { "to": 2014 },
   "signals": [
     {"id": "OUTBACK_STEER_ANGLE_746", "path": "Control", "fmt": { "len": 8, "max": 635, "min": -640, "mul": 5, "sign": true, "unit": "degrees" }, "name": "Steering wheel angle, v2"}
   ]},
@@ -560,11 +560,11 @@
   "signals": [
     {"id": "OUTBACK_EOT_V2", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10EC"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10EC"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_EXH_VVT_RETARD_ANG", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Exhaust VVT retard angle right"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10ED"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "10ED"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_EXH_VVT_RETARD_ANG_LEFT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Exhaust VVT retard angle left"}
   ]},
@@ -648,7 +648,7 @@
   "signals": [
     {"id": "OUTBACK_INT_VVT_ADVANCE_TGT_ANG", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Intake VVT advance, target angle left"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1291"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1291"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_EXH_VVT_RETARD_TGT", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "degrees" }, "name": "Exhaust VVT retard, target angle right"}
   ]},
@@ -680,7 +680,7 @@
   "signals": [
     {"id": "OUTBACK_SPLIT_RAT_FUEL_INJ_1", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Split ratio of fuel injection 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1353"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1353"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_SPLIT_RAT_FUEL_INJ_2", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Split ratio of fuel injection 2"}
   ]},
@@ -692,11 +692,11 @@
   "signals": [
     {"id": "OUTBACK_SPLIT_RAT_FUEL_INJ_4", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Split ratio of fuel injection 4"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1357"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1357"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_DIRECT_FUEL_INJ_TIME_1", "path": "Fuel", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "milliseconds" }, "name": "Direct fuel injection time 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1358"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1358"}, "freq": 1, "filter": { "to": 2014, "from": 2020 }, "dbgfilter": { "to": 2020, "years": [2023], "from": 2025 },
   "signals": [
     {"id": "OUTBACK_DIRECT_FUEL_INJ_TIME_2", "path": "Fuel", "fmt": { "len": 16, "max": 262.14, "div": 250, "unit": "milliseconds" }, "name": "Direct fuel injection time 2"}
   ]},
