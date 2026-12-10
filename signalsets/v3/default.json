@@ -592,7 +592,7 @@
   "signals": [
     {"id": "OUTBACK_CLUTCH_PRESSED", "path": "Control", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "Clutch pedal position"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1233"}, "freq": 0.25, "dbgfilter": { "to": 2014, "years": [2016, 2017], "from": 2019 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1233"}, "freq": 0.25, "dbgfilter": { "to": 2014, "years": [2016, 2017, 2019, 2020], "from": 2022 },
   "signals": [
     {"id": "OUTBACK_BRAKE_PRESSED", "path": "Control", "fmt": { "len": 8, "max": 100, "div": 2.55, "unit": "percent" }, "name": "Brake pedal position"}
   ]},

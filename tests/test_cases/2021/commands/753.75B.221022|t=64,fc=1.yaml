@@ -1,11 +1,11 @@
 command_id: 753.75B.221022|t=64,fc=1
 test_cases:
 - expected_values:
-    OUTBACK_TP_FL: 32.2
-    OUTBACK_TP_FR: 32.4
-    OUTBACK_TP_RL: 32.4
+    OUTBACK_TP_FL: 32
+    OUTBACK_TP_FR: 32.6
+    OUTBACK_TP_RL: 32.6
     OUTBACK_TP_RR: 32.6
-  response: 75B07621022A1A2A3A2
+  response: 75B07621022A0A3A3A3
 - expected_values:
     OUTBACK_TP_FL: 32.6
     OUTBACK_TP_FR: 33.2
