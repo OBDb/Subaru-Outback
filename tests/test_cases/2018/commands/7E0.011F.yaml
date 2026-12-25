@@ -7,6 +7,21 @@ test_cases:
     RUNTM: 2462
   response: 7E804411F099E
 - expected_values:
+    RUNTM: 2613
+  response: 7E804411F0A35
+- expected_values:
+    RUNTM: 2653
+  response: 7E804411F0A5D
+- expected_values:
+    RUNTM: 2689
+  response: 7E804411F0A81
+- expected_values:
+    RUNTM: 2721
+  response: 7E804411F0AA1
+- expected_values:
+    RUNTM: 2772
+  response: 7E804411F0AD4
+- expected_values:
     RUNTM: 3376
   response: 7E804411F0D30
 - expected_values:
