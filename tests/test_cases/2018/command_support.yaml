@@ -31,6 +31,7 @@ supported_commands_by_ecu:
   - 7B0.7B8.221027|t=64,fc=1:OUTBACK_RL_VSS
   - 7B0.7B8.221029|t=64,fc=1:OUTBACK_STEER_ANGLE
   "7DF":
+  - 7DF.0104
   - 7DF.0105
   - 7DF.0110
   - 7DF.0144
@@ -268,7 +269,6 @@ unsupported_commands_by_ecu:
   "7C0":
   - 7C0.2129
   "7DF":
-  - 7DF.0104
   - 7DF.010D
   - 7DF.012F
   - 7DF.0131
