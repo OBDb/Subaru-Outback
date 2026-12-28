@@ -10,5 +10,5 @@ test_cases:
     OUTBACK_ODO_7A2_10E5: 2560
   response: 7AA056210E50500
 - expected_values:
-    OUTBACK_ODO_7A2_10E5: 12836
-  response: 7AA056210E51912
+    OUTBACK_ODO_7A2_10E5: 16240
+  response: 7AA056210E51FB8
